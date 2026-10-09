@@ -2,9 +2,9 @@
 
 ## 1. Contexte et définition du problème
 
-Les personnes débutant la musculation au poids du corps peuvent rencontrer plusieurs difficultés lorsqu'elles s'entraînent seules. Elles peuvent notamment avoir du mal à choisir leurs exercices, à organiser leurs séances ou à vérifier si leurs mouvements sont correctement réalisés.
+Les personnes qui débutent la musculation en salle, mais qui n’ont pas toujours le temps de s’y rendre et souhaitent donc s’entraîner chez elles, peuvent rencontrer des difficultés pour réaliser correctement les exercices sans risquer de se blesser. L’application vise à les accompagner en leur proposant un suivi de leurs mouvements afin de les aider à adopter une bonne technique d’exécution.
 
-**BodyForm** est un projet d'application destiné principalement aux personnes débutantes souhaitant pratiquer la musculation au poids du corps.
+**BodyForm** est un projet d’application destiné principalement aux personnes débutantes souhaitant pratiquer la musculation au poids du corps.
 
 L'application aura pour objectif d'accompagner l'utilisateur pendant ses séances, de lui fournir un retour sur l'exécution de certains mouvements et de lui permettre de suivre sa progression.
 
@@ -61,8 +61,6 @@ Les autres exercices ne sont pas indispensables à la réussite du projet et pou
 
 Le projet ne vise pas à remplacer un coach sportif ou un professionnel de santé. L'analyse réalisée par l'application constitue une aide au suivi de l'exécution des exercices et ne garantit pas une évaluation parfaite de la technique.
 
-Le projet devra rester réalisable dans le temps disponible pour le TFE.
-
 ---
 
 ## 4. Fonctionnalités attendues
@@ -82,8 +80,8 @@ L'utilisateur pourra :
 L'utilisateur pourra :
 
 - consulter les exercices disponibles ;
-- consulter les informations d'un exercice ;
-- consulter les consignes d'exécution ;
+- consulter les infos de chaque exercices ;
+- consulter les consignes de chaque exercices;
 - connaître le nombre de séries et de répétitions prévues.
 
 ### 4.3. Gestion des séances
@@ -91,7 +89,7 @@ L'utilisateur pourra :
 L'utilisateur pourra :
 
 - créer une séance ;
-- sélectionner des exercices ;
+- sélectionner le muscle qu'il veut travailler;
 - démarrer une séance ;
 - suivre les exercices prévus ;
 - terminer une séance ;
@@ -107,7 +105,7 @@ Le système devra pouvoir :
 - suivre les mouvements de l'utilisateur ;
 - calculer certains angles ou paramètres du mouvement ;
 - détecter les répétitions ;
-- analyser certains critères du squat ;
+- analyser certains critère pour les exercices ;
 - fournir un retour à l'utilisateur.
 
 Exemple de retour :
@@ -174,7 +172,6 @@ Les informations suivantes pourront être enregistrées :
 - Adresse e-mail
 - Mot de passe
 - Niveau de l’utilisateur
-- Informations nécessaires à la personnalisation de l’expérience
 
 ### 6.2 Données des séances
 
@@ -308,7 +305,7 @@ Le backend devra :
 - Permettre la communication avec l’application mobile.
 - Enregistrer les données dans la base de données.
 - Fournir les principales routes de l’API.
-- Être documenté avec Swagger/OpenAPI.
+- Être documenté avec Swagger.
 - Séparer les données des différents utilisateurs.
 - Protéger les informations sensibles.
 
@@ -342,14 +339,11 @@ Les outils envisagés sont :
 - Visual Studio Code
 - Git
 - GitHub
-- GitHub Projects
-- GitHub Wiki
-- Figma
-- React Native
+- React 
 - TypeScript
 - Node.js
 - PostgreSQL
-- Swagger/OpenAPI
+- Swagger
 
 La technologie utilisée pour l’intégration de la Kinect sera définie après les recherches et les premiers prototypes.
 
