@@ -1,4 +1,4 @@
-# Cahier des charges — BodyTrack
+# Cahier des charges — BodyForm
 
 ## 1. Contexte et définition du problème
 
