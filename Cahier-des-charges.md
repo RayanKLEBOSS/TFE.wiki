@@ -4,7 +4,7 @@
 
 Les personnes débutant la musculation au poids du corps peuvent rencontrer plusieurs difficultés lorsqu'elles s'entraînent seules. Elles peuvent notamment avoir du mal à choisir leurs exercices, à organiser leurs séances ou à vérifier si leurs mouvements sont correctement réalisés.
 
-**BodyTrack** est un projet d'application destiné principalement aux personnes débutantes souhaitant pratiquer la musculation au poids du corps.
+**BodyForm** est un projet d'application destiné principalement aux personnes débutantes souhaitant pratiquer la musculation au poids du corps.
 
 L'application aura pour objectif d'accompagner l'utilisateur pendant ses séances, de lui fournir un retour sur l'exécution de certains mouvements et de lui permettre de suivre sa progression.
 
